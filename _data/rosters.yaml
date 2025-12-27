@@ -1,3 +1,49 @@
+2025:
+  boys:
+    - { name: "Christian Alderson", varsity: true }
+    - { name: "Broden Bachman" }
+    - { name: "Parker Barnett", varsity: true }
+    - { name: "Walt Cooper", varsity: true }
+    - { name: "Mark Crook", varsity: true }
+    - { name: "Ethan Dickson" }
+    - { name: "Andrew Howard" }
+    - { name: "Luke Johnson", varsity: true }
+    - { name: "Owen Jouglet" }
+    - { name: "Dylan Maples", varsity: true }
+    - { name: "Luke Morris" }
+    - { name: "Stephen Orta" }
+    - { name: "Owen Roberts", varsity: true }
+    - { name: "Casey Sapp", varsity: true }
+    - { name: "Jacob Weirenga", varsity: true }
+    - { name: "Asher Woodard" }
+    - { name: "Connor Young" }
+  girls:
+    - { name: "Madelyn Ashbaugh" }
+    - { name: "Olivia Rose Baguinat", varsity: true }
+    - { name: "Brooklyn Biles" }
+    - { name: "Anessa Del Valle", varsity: true }
+    - { name: "Brooke Doty" }
+    - { name: "Elizabeth Evans", varsity: true }
+    - { name: "Collins Finlen" }
+    - { name: "Jade Guillermo", varsity: true }
+    - { name: "Charlotte Hardt", varsity: true }
+    - { name: "Anna Henriksen", varsity: true }
+    - { name: "Hannah Hill", varsity: true }
+    - { name: "Serenity Holland", varsity: true }
+    - { name: "Skylar Law", varsity: true }
+    - { name: "Anna Lindy", varsity: true }
+    - { name: "Clara Morris", varsity: true }
+    - { name: "Caitlyn Neely" }
+    - { name: "Lily Kate Robley", varsity: true }
+    - { name: "Sydnie Sanderson" }
+    - { name: "Nora Shug" }
+    - { name: "Koa Simpson" }
+    - { name: "Allie Spink", varsity: true }
+    - { name: "Mae Watkins", varsity: true }
+    - { name: "Hazel Webber" }
+    - { name: "Bianca Wical", varsity: true }
+    - { name: "Keira Young", varsity: true }
+
 2024:
   boys:
     - { name: "Christian Alderson", varsity: true }
