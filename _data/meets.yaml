@@ -1,3 +1,88 @@
+# 2026
+- title: "2026 State Championship"
+  notes: "5A-6A Division"
+  team_results:
+    - title: Girls Overall
+      result: 4th place
+    - title: Boys Overall
+      result: 6th place
+
+  relays:
+    - event: Women 200 Yard Medley Relay
+      placement: 12th
+      team: [Serenity Holland, Clara Morris, Hazel Webber, Caitlyn Neely]
+
+    - event: Men 200 Yard Medley Relay
+      placement: 15th
+      team: [Ethan Dickens, Christian Alderson, Owen Roberts, Deisen Stifflemire]
+
+    - event: Women 200 Yard Free Relay
+      placement: 2nd
+      team: [Ellie McDonald, Lily Kate Robley, Brooke Doty, Allie Spink]
+
+    - event: Men 200 Yard Free Relay
+      placement: 5th
+      team: [Walt Cooper, Christian Alderson, Casey Sapp, Mark Crook]
+
+    - event: Women 400 Yard Free Relay
+      placement: 4th
+      team: [Ellie McDonald, Brooke Doty, Lily Kate Robley, Allie Spink]
+
+    - event: Men 400 Yard Free Relay
+      placement: 4th
+      team: [Mark Crook, Deisen Stifflemire, Christian Alderson, Walt Cooper]
+
+  individuals:
+    - name: Brooke Doty
+      events:
+        200 Freestyle: 8th
+        100 Butterfly: 10th
+
+    - name: Hazel Webber
+      events:
+        200 Freestyle: 15th
+        500 Freestyle: 5th
+
+    - name: Allie Spink
+      events:
+        200 IM: 5th
+        100 Freestyle: 5th
+
+    - name: Mark Crook
+      events:
+        200 IM: 2nd
+        100 Backstroke: 4th
+
+    - name: Walt Cooper
+      events:
+        50 Freestyle: 3rd
+        100 Freestyle: 6th
+
+    - name: Ellie McDonald
+      events:
+        100 Butterfly: 3rd
+        100 Backstroke: 4th
+
+    - name: Lily Kate Robley
+      events:
+        100 Backstroke: 12th
+
+    - name: Clara Morris
+      events:
+        100 Breaststroke: 15th
+
+    - name: Elizabeth Evans
+      events:
+        1 meter Diving: 3rd
+
+    - name: Anna Lindy
+      events:
+        1 meter Diving: 7th
+
+    - name: Casey Sapp
+      events:
+        1 meter Diving: 1st
+
 # 2025
 - title: "2025 State Championship"
   notes: "6A-7A Division"
