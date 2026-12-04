@@ -1,3 +1,48 @@
+2026:
+  boys:
+    - { name: "Todd Abel" }
+    - { name: "Christian Alderson", varsity: true }
+    - { name: "Christopher Brown-Carter Jr." }
+    - { name: "Jude Carroll" }
+    - { name: "Walt Cooper", varsity: true }
+    - { name: "Mark Crook", varsity: true }
+    - { name: "Alec Del Valle" }
+    - { name: "Ethan Dickens", varsity: true }
+    - { name: "Samuel Macnab" }
+    - { name: "Stephen Orta", varsity: true }
+    - { name: "Owen Roberts", varsity: true }
+    - { name: "Casey Sapp", varsity: true }
+    - { name: "Grady Stephens" }
+    - { name: "Deisen Stifflemire" }
+    - { name: "Jacob Weirenga", varsity: true }
+    - { name: "Connor Young", varsity: true }
+  girls:
+    - { name: "Madelyn Ashbaugh", varsity: true }
+    - { name: "Olivia Rose Baguinat", varsity: true }
+    - { name: "Brooklyn Biles", varsity: true }
+    - { name: "Julianne Carroll" }
+    - { name: "Emelia Crook" }
+    - { name: "Anessa Del Valle", varsity: true }
+    - { name: "Brooke Doty", varsity: true }
+    - { name: "Elizabeth Evans", varsity: true }
+    - { name: "Jade Guillermo", varsity: true }
+    - { name: "Charlotte Hardt", varsity: true }
+    - { name: "Hannah Hill", varsity: true }
+    - { name: "Serenity Holland", varsity: true }
+    - { name: "Skylar Law", varsity: true }
+    - { name: "Anna Lindy", varsity: true }
+    - { name: "Ellie McDonald" }
+    - { name: "Clara Morris", varsity: true }
+    - { name: "Caitlyn Neely", varsity: true }
+    - { name: "Lily Kate Robley", varsity: true }
+    - { name: "Azul Saavedra Mariano" }
+    - { name: "Nora Schug", varsity: true }
+    - { name: "Koa Simpson", varsity: true }
+    - { name: "Allie Spink", varsity: true }
+    - { name: "Ivy Stifflemire" }
+    - { name: "Mae Watkins", varsity: true }
+    - { name: "Hazel Webber", varsity: true }
+
 2025:
   boys:
     - { name: "Christian Alderson", varsity: true }
